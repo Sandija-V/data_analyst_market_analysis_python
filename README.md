@@ -1,0 +1,1 @@
+![Market Sweet Spot](market_sweet_spot.png)
